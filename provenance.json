@@ -1,0 +1,20 @@
+{
+  "schema": "dirtree-demo-provenance/0.1",
+  "record_type": "fanvault.backstage.blue_text_chat",
+  "demo": true,
+  "source_system": "FanVault.Live",
+  "source_session_id": null,
+  "transcript_file": "conversation.md",
+  "capture_method": "fictional_demo_manual",
+  "source_evidence": [],
+  "participants": [
+    {"display_name": "Demo Artist", "role": "artist", "identity_status": "fictional"},
+    {"display_name": "Demo Fan", "role": "fan", "identity_status": "fictional"}
+  ],
+  "message_count": 4,
+  "recording_or_livekit_capture_verified": false,
+  "permissions": {"status": "not_applicable_fictional_demo"},
+  "claims": [
+    {"claim": "The transcript illustrates a Backstage Blue chat", "status": "demonstration_only"}
+  ]
+}
