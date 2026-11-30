@@ -1,6 +1,6 @@
 # FanVault → DirTree: Blue Chat publishing demo
 
-This is a **fictional, static publishing demonstration**, not an export from an actual FanVault session.
+This is a **fictional, static publishing demonstration**, not an export from an actual FanVault session inspired by Dave Winer of [scripting news] (http://scripting.com/)
 
 1. Create an empty public *test* repository on GitHub.
 2. Upload `conversation.md`, `provenance.json`, and this `README.md` to the repository root.
